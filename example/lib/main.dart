@@ -1,5 +1,5 @@
 import 'package:enhanced_drop_down_example/person.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:enhanced_drop_down/enhanced_drop_down.dart';
 import 'constants.dart';
 
