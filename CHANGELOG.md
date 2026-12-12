@@ -1,3 +1,8 @@
+## [0.4.3+0]
+* Migrating plugin to use material_ui instead of material
+* Upgrading min Flutter version to be **3.47.0**
+* Upgrading min dart sdk version to **3.13.0**.
+
 ## [0.4.2+1]
   * Allowing http dependency to be within major version range.
 
